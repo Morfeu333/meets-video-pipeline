@@ -1,0 +1,17 @@
+# Video files (don't commit large media)
+*.mp4
+*.mkv
+*.mov
+*.avi
+*.webm
+*.aac
+*.mp3
+*.wav
+
+# Processing artifacts
+.process.log
+.processing.lock
+
+# OS files
+.DS_Store
+Thumbs.db
